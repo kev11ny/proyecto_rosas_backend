@@ -1,0 +1,6 @@
+processed/
+uploads/
+*.mp4
+__pycache__/
+.venv/
+video_prueba.mp4
